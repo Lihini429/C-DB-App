@@ -198,7 +198,7 @@ namespace app10
 
         private void btndelete_Click(object sender, EventArgs e)
         {
-            DialogResult = MessageBox.Show("Do you really want to delete this selectrecord", "Update",
+            DialogResult = MessageBox.Show("Do you really want to deleted succsesfully, "Update",
                MessageBoxButtons.YesNo, MessageBoxIcon.Question);
             if (DialogResult == DialogResult.Yes)
             {
